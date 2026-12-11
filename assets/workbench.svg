@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="348" viewBox="0 0 1120 348" role="img" aria-labelledby="title desc">
+  <title id="title">Muqeet Mahmood — The Workbench</title>
+  <desc id="desc">An engineering workbench banner with a circuit diagram linking build, test, and ship.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#233044" stroke-width="1"/></pattern>
+    <linearGradient id="wash" x2="1" y2="1"><stop stop-color="#141F31"/><stop offset="1" stop-color="#0A1220"/></linearGradient>
+  </defs>
+  <rect width="1120" height="348" rx="24" fill="#0C1524"/>
+  <rect x="12" y="12" width="1096" height="324" rx="16" fill="url(#wash)" stroke="#405267"/>
+  <path d="M715 13H1090Q1107 13 1107 30V318Q1107 335 1090 335H715Z" fill="url(#grid)"/>
+  <path d="M45 72H1076" stroke="#405267"/>
+  <g font-family="monospace" font-size="18" font-weight="700" letter-spacing="2">
+    <circle cx="54" cy="47" r="5" fill="#70E4C1"/>
+    <text x="72" y="53" fill="#87E7CD">THE WORKBENCH</text>
+    <text x="1075" y="53" fill="#B4C6DB" text-anchor="end">MUQEET04 / GITHUB</text>
+  </g>
+  <text x="46" y="172" fill="#F5F8FF" font-family="system-ui, sans-serif" font-size="72" font-weight="800" letter-spacing="-3">Muqeet Mahmood</text>
+  <text x="52" y="225" fill="#C8D6E7" font-family="system-ui, sans-serif" font-size="27">Full-stack development &amp; applied AI</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M722 217h51v-91h83v59h81v66h91" stroke="#537B8A" stroke-width="2"/>
+    <path d="M722 217h51v-91h83" stroke="#70E4C1" stroke-width="4"/>
+    <path d="M856 126v59h81" stroke="#8BB4FF" stroke-width="4"/>
+    <path d="M937 185v66h91" stroke="#F6B576" stroke-width="4"/>
+    <path d="M792 250h48v40h188M884 102h148v58h46" stroke="#405267" stroke-width="2" stroke-dasharray="4 7"/>
+    <circle cx="856" cy="126" r="8" fill="#112030" stroke="#70E4C1" stroke-width="3"/>
+    <circle cx="937" cy="185" r="8" fill="#112030" stroke="#8BB4FF" stroke-width="3"/>
+    <circle cx="1028" cy="251" r="8" fill="#112030" stroke="#F6B576" stroke-width="3"/>
+  </g>
+  <g font-family="monospace" font-size="17" font-weight="700" letter-spacing="1">
+    <text x="798" y="109" fill="#70E4C1">BUILD</text>
+    <text x="956" y="191" fill="#A5C6FF">TEST</text>
+    <text x="973" y="232" fill="#F6B576">SHIP</text>
+    <text x="53" y="297" fill="#ADC1D5">INDUSTRY / RESEARCH / NETWORKS</text>
+  </g>
+</svg>

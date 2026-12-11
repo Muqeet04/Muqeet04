@@ -1,42 +1,40 @@
-# Muqeet Mahmood
+![Muqeet Mahmood’s Workbench: full-stack development and applied AI](./assets/workbench.svg)
 
-**Full-stack development · Applied AI · Computer vision**
+I’m **Muqeet Mahmood**, a computer science student. I build software for specific workflows, from planning cotton-spinning production to checking evidence in research papers.
 
-I’m a computer science student building software that solves specific problems: planning cotton-spinning production, tracing evidence in research papers, and making networking concepts easier to explore.
+[Portfolio site](https://portfolio-two-alpha-58.vercel.app) · [LinkedIn](https://www.linkedin.com/in/muqeet-mahmood-30a62b334/) · [All repositories](https://github.com/Muqeet04?tab=repositories)
 
-[Portfolio](https://portfolio-two-alpha-58.vercel.app) · [LinkedIn](https://www.linkedin.com/in/muqeet-mahmood-30a62b334/)
-
-## Selected projects
+## 01 / Industry
 
 ### [MM Spinning Calculator](https://github.com/Muqeet04/spinning-calculator)
-An offline Flutter toolkit for cotton spinning mills. It brings yarn-count conversions, production planning, doffing calculations, waste tracking and costing into one app, with PDF reports.
+**The problem:** Mill planners need to move between yarn counts, machine output, waste, and costing.  
+**What I built:** An offline Flutter toolkit that brings those calculations into one workflow, with PDF reports. One codebase ships to the web and Android.
 
-[Web demo](https://spinning-calculator.vercel.app) · [Android releases](https://github.com/Muqeet04/spinning-calculator/releases)  
+[Open the web app](https://spinning-calculator.vercel.app) · [Get the Android APK](https://github.com/Muqeet04/spinning-calculator/releases)  
 `Flutter` `Dart` `GitHub Actions`
 
-### [LitReview Automator](https://github.com/Muqeet04/research-tool)
-A research workflow that matches references to papers, finds legally accessible full text, and fills a user-supplied Excel review template. Extracted fields carry quotes and page references so readers can check the source.
+## 02 / Research and applied AI
 
-`Python` `PyMuPDF` `Excel` `Ollama`
+### [LitReview Automator](https://github.com/Muqeet04/research-tool)
+**The problem:** A summary is hard to trust if you can’t find the original passage.  
+**What I built:** A tool that takes a reference list and an Excel template, finds legally accessible papers, and fills the workbook with extracted values backed by quotes and page references.
 
 ### [Skin Lesion Classification](https://github.com/Muqeet04/skin-lesion-classification-ham10000)
-An EfficientNetB3 research prototype for seven HAM10000 classes. The repository reports **82.8% held-out accuracy** with a lesion-level split. The project includes Grad-CAM visualizations and a Colab interface. It is not clinically validated.
+**The experiment:** An EfficientNetB3 prototype for seven HAM10000 lesion classes. The project reports **82.8% accuracy on a lesion-level held-out test set** and includes Grad-CAM visualizations to inspect model predictions. This is a research prototype, not a clinical tool.
 
-`TensorFlow` `Keras` `EfficientNetB3` `Google Colab`
+`Python` `PyMuPDF` `Ollama` `TensorFlow` `Keras`
+
+## 03 / Networks
 
 ### [TCP Congestion Control Explorer](https://github.com/Muqeet04/tcp-congestion-control-explorer)
-An interactive packet-level simulator for comparing TCP Reno, CUBIC and BBR under the same network conditions. Explore congestion windows, throughput, RTT and loss as the simulation runs.
+**What happens when packets start dropping?** Change the network conditions and compare how TCP Reno, CUBIC, and BBR respond. The browser runs a packet-level simulation and charts congestion windows, throughput, RTT, and loss as it goes.
 
-[Live simulator](https://tcp-congestion-control-explorer.vercel.app)  
+[Try the live simulator](https://tcp-congestion-control-explorer.vercel.app)  
 `React` `TypeScript` `Vite` `D3`
+
+## 04 / Collaboration
 
 ### [TaskFlow](https://github.com/Muqeet04/task-management-system)
 A full-stack task manager with task sharing, progress tracking, and real-time notifications.
 
 `React` `Node.js` `Express` `MySQL` `Socket.IO`
-
-## What I work with
-
-- **Applied ML:** Python, TensorFlow/Keras, OpenCV
-- **Web:** React, TypeScript, Node.js, Express, REST APIs, SQL
-- **Mobile and delivery:** Flutter, Dart, GitHub Actions, Vercel

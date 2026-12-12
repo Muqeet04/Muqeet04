@@ -41,7 +41,7 @@ A full-stack task manager with task sharing, progress tracking, and real-time no
 
 ## 05 / Learning Lab
 
-### Quantum Computing Projects
+### [Quantum Computing Projects](https://github.com/Muqeet04/quantum-computing-projects)
 **Can a quantum coin land the same way every time?** I used Qiskit to compare a single Hadamard gate, which gives roughly 50/50 outcomes, with two in a row, which always return the starting qubit to `0` in the ideal simulator. The same project uses histograms to show how measurements line up in a Bell pair and a three-qubit GHZ state.
 
 `Python` `Qiskit` `Quantum circuit simulation`

@@ -1,71 +1,76 @@
 ![Muqeet Mahmood’s Workbench: full-stack development and applied AI](./assets/workbench.svg)
 
-I’m **Muqeet Mahmood**, a Computer Science student at **FAST-NUCES**, focused on full-stack development, applied AI and quantum computing. I build software for specific workflows, contribute fixes to open-source projects, and document the evidence behind my engineering decisions.
+I’m **Muqeet Mahmood**, a Computer Science student at **FAST-NUCES**. I build web and mobile tools, run experiments on AI reliability, contribute fixes to open-source projects, and explore quantum computing.
 
 [Portfolio site](https://portfolio-two-alpha-58.vercel.app) · [LinkedIn](https://www.linkedin.com/in/muqeet-mahmood-30a62b334/) · [All repositories](https://github.com/Muqeet04?tab=repositories)
 
-## 01 / Open-source engineering
+## 01 / Selected projects
 
-Selected upstream pull requests, with reproducible changes and regression tests. These are **submitted for review**, not claimed as merged contributions.
+### [Spin Logic](https://github.com/Muqeet04/spinning-calculator) · Industry
+An offline Flutter toolkit for cotton-spinning mills that brings yarn count conversion, production planning, waste and costing into one workflow with PDF export. Available for web and Android.
 
-| Project | Contribution |
-| :--- | :--- |
-| [ZenML](https://github.com/zenml-io/zenml) | Restored nested tuples in set artifacts ([#5595](https://github.com/zenml-io/zenml/pull/5595)); fixed temporary YOLO weight export lifetime ([#5599](https://github.com/zenml-io/zenml/pull/5599)); made warm inference report the version actually loaded ([#5600](https://github.com/zenml-io/zenml/pull/5600)). |
-| [Autumn](https://github.com/useautumn/typescript/pull/93) | Reduced the Convex adapter's unminified browser ESM bundle by **84% in a local benchmark** (about 920 KB to 146 KB), preserving the existing API. |
-| [Evidence](https://github.com/evidence-dev/evidence/pull/3405) | Fixed incorrect 100% stacked chart normalization when custom tooltip fields are present; verified the original values and counts in Chromium. |
-| [TwelveLabs](https://github.com/twelvelabs-io/twelvelabs-python/pull/189) | Corrected sync/async Python SDK task polling examples and clarified search-result ranking behavior. |
-| [RAGFlow](https://github.com/infiniflow/ragflow/pull/24084) | Preserved Markdown code blocks during custom-delimiter splitting in the Go ingestion pipeline. |
-| [Omnara](https://github.com/omnara-ai/omnara/pull/1080) | Fixed SDK event streaming for clients configured to return raw data, with a regression test. |
-| [FastGPT](https://github.com/labring/FastGPT/pull/9247) | Localized nested workflow errors using the request language while preserving the original stored error keys. |
-
-## 02 / Industry
-
-### [MM Spinning Calculator](https://github.com/Muqeet04/spinning-calculator)
-**The problem:** Mill planners need to move between yarn counts, machine output, waste, and costing.  
-**What I built:** An offline Flutter toolkit that brings those calculations into one workflow, with PDF reports. One codebase ships to the web and Android.
-
-[Open the web app](https://spinning-calculator.vercel.app) · [Get the Android APK](https://github.com/Muqeet04/spinning-calculator/releases)  
+[Try the web app](https://spinning-calculator.vercel.app) · [Android releases](https://github.com/Muqeet04/spinning-calculator/releases)  
 `Flutter` `Dart` `GitHub Actions`
 
-## 03 / Research and applied AI
+### [TCP Congestion Control Explorer](https://github.com/Muqeet04/tcp-congestion-control-explorer) · Networks
+Compare Reno, CUBIC and BBR under the same simulated network conditions. A browser-based TypeScript packet simulator charts congestion window, throughput, RTT and packet loss.
 
-### [LitReview Automator](https://github.com/Muqeet04/research-tool)
-**The problem:** A summary is hard to trust if you can’t find the original passage.  
-**What I built:** A tool that takes a reference list and an Excel template, finds legally accessible papers, and fills the workbook with extracted values backed by quotes and page references.
+[Try the simulator](https://tcp-congestion-control-explorer.vercel.app)  
+`React` `TypeScript` `D3`
 
-### [Invoice Confidence Validator](https://github.com/Muqeet04/invoice-confidence-validator)
-**The experiment:** Investigated confidence versus correctness in 37 extraction runs across 11 synthetic invoice identities. One wrong date was returned at **96% extraction confidence**. Built a local Streamlit dashboard to inspect source evidence, compare review thresholds and validate extracted JSON with explicit rules. The findings are specific to the test data, not a production accuracy claim.
+### [Invoice Confidence Validator](https://github.com/Muqeet04/invoice-confidence-validator) · Applied AI
+In 37 runs across 11 synthetic invoice identities, one incorrect date came back with **96% extraction confidence**. I built a Streamlit dashboard to inspect source PDFs and compare confidence thresholds with explicit validation rules. These are experimental findings, not production accuracy estimates.
 
-`Python` `Streamlit` `Document AI` `Data validation`
+[Walkthrough and findings](https://github.com/Muqeet04/invoice-confidence-validator#a-two-minute-walkthrough)  
+`Python` `Streamlit` `Document AI`
 
-### [Skin Lesion Classification](https://github.com/Muqeet04/skin-lesion-classification-ham10000)
-**The experiment:** An EfficientNetB3 prototype for seven HAM10000 lesion classes. The project reports **82.8% accuracy on a lesion-level held-out test set** and includes Grad-CAM visualizations to inspect model predictions. This is a research prototype, not a clinical tool.
+### [LitReview Automator](https://github.com/Muqeet04/research-tool) · Research
+Give it a reference list and an Excel template. It finds legally accessible papers and fills the workbook with extracted fields, source quotes and page references to support verification.
 
-`Python` `PyMuPDF` `Ollama` `TensorFlow` `Keras`
+`Python` `PyMuPDF` `Ollama`
 
-## 04 / Networks
-
-### [TCP Congestion Control Explorer](https://github.com/Muqeet04/tcp-congestion-control-explorer)
-**What happens when packets start dropping?** Change the network conditions and compare how TCP Reno, CUBIC, and BBR respond. The browser runs a packet-level simulation and charts congestion windows, throughput, RTT, and loss as it goes.
-
-[Try the live simulator](https://tcp-congestion-control-explorer.vercel.app)  
-`React` `TypeScript` `Vite` `D3`
-
-## 05 / Collaboration
-
-### [TaskFlow](https://github.com/Muqeet04/task-management-system)
-A full-stack task manager with task sharing, progress tracking, and real-time notifications.
+### [TaskFlow](https://github.com/Muqeet04/task-management-system) · Full-stack
+A full-stack task manager with task sharing, progress tracking and real-time notifications.
 
 `React` `Node.js` `Express` `MySQL` `Socket.IO`
 
-## 06 / Learning Lab
+### [Quantum Computing Projects](https://github.com/Muqeet04/quantum-computing-projects) · Learning Lab
+Hands-on Qiskit experiments comparing superposition, interference, Bell pairs and GHZ states on an ideal simulator. A single Hadamard gate gives roughly 50/50 outcomes; two in succession return the starting qubit to zero.
 
-### [Quantum Computing Projects](https://github.com/Muqeet04/quantum-computing-projects)
-**Can a quantum coin land the same way every time?** I used Qiskit to compare a single Hadamard gate, which gives roughly 50/50 outcomes, with two in a row, which always return the starting qubit to `0` in the ideal simulator. The same project uses histograms to show how measurements line up in a Bell pair and a three-qubit GHZ state.
+`Python` `Qiskit` `Circuit simulation`
 
-`Python` `Qiskit` `Quantum circuit simulation`
+## 02 / Open-source engineering
 
-## 07 / Technical skills
+**[Autumn #93](https://github.com/useautumn/typescript/pull/93) · Open**
+
+Proposed a Convex adapter change that reduced the unminified browser ESM bundle from about 920 KB to 146 KB (**84% smaller in a local benchmark**). All 333 mocked compatibility cases matched the published adapter.
+
+**[ZenML #5595](https://github.com/zenml-io/zenml/pull/5595) · Open**
+
+Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix.
+
+<details>
+<summary>More upstream pull requests (7)</summary>
+
+| Project | Contribution |
+| :--- | :--- |
+| [ZenML #5599](https://github.com/zenml-io/zenml/pull/5599) | Preserve exported YOLO weights before temporary-directory cleanup. |
+| [ZenML #5600](https://github.com/zenml-io/zenml/pull/5600) | Report the exact artifact version used for warm inference. |
+| [Evidence #3405](https://github.com/evidence-dev/evidence/pull/3405) | Correct 100% stacked charts with custom tooltip fields; verified original amounts and counts in Chromium. |
+| [TwelveLabs #189](https://github.com/twelvelabs-io/twelvelabs-python/pull/189) | Correct sync/async Python SDK task polling examples and clarify search ranking. |
+| [RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084) | Preserve Markdown code blocks during delimiter splitting in the Go ingestion pipeline. |
+| [Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080) | Fix event streaming for SDK clients configured for raw data. |
+| [FastGPT #9247](https://github.com/labring/FastGPT/pull/9247) | Localize nested workflow errors without changing stored translation keys. |
+
+</details>
+
+These are upstream submissions; links show their current review and merge status.
+
+## 03 / Additional research
+
+**[Skin Lesion Classification](https://github.com/Muqeet04/skin-lesion-classification-ham10000)** — EfficientNetB3 prototype for seven HAM10000 classes, with Grad-CAM visualizations. The project reports 82.8% accuracy on a lesion-level held-out test set. Research prototype, not a clinical tool.
+
+## 04 / Technical skills
 
 | Area | Tools and concepts |
 | :--- | :--- |

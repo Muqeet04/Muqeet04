@@ -50,12 +50,13 @@ Proposed a Convex adapter change that reduced the unminified browser ESM bundle 
 Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix.
 
 <details>
-<summary>More upstream pull requests (7)</summary>
+<summary>More upstream pull requests (8)</summary>
 
 | Project | Contribution |
 | :--- | :--- |
 | [ZenML #5599](https://github.com/zenml-io/zenml/pull/5599) | Preserve exported YOLO weights before temporary-directory cleanup. |
 | [ZenML #5600](https://github.com/zenml-io/zenml/pull/5600) | Report the exact artifact version used for warm inference. |
+| [ZenML #5602](https://github.com/zenml-io/zenml/pull/5602) | Separate YOLO training and validation images; verified zero overlap in a 50-image export experiment. |
 | [Evidence #3405](https://github.com/evidence-dev/evidence/pull/3405) | Correct 100% stacked charts with custom tooltip fields; verified original amounts and counts in Chromium. |
 | [TwelveLabs #189](https://github.com/twelvelabs-io/twelvelabs-python/pull/189) | Correct sync/async Python SDK task polling examples and clarify search ranking. |
 | [RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084) | Preserve Markdown code blocks during delimiter splitting in the Go ingestion pipeline. |

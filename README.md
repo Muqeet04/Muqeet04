@@ -50,7 +50,7 @@ Proposed a Convex adapter change that reduced the unminified browser ESM bundle 
 Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix.
 
 <details>
-<summary>More upstream pull requests (9)</summary>
+<summary>More upstream pull requests (13)</summary>
 
 | Project | Contribution |
 | :--- | :--- |
@@ -61,7 +61,11 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [Evidence #3405](https://github.com/evidence-dev/evidence/pull/3405) | Correct 100% stacked charts with custom tooltip fields; verified original amounts and counts in Chromium. |
 | [TwelveLabs #189](https://github.com/twelvelabs-io/twelvelabs-python/pull/189) | Correct sync/async Python SDK task polling examples and clarify search ranking. |
 | [RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084) | Preserve Markdown code blocks during delimiter splitting in the Go ingestion pipeline. |
-| [Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080) | Fix event streaming for SDK clients configured for raw data. |
+| [Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080) · Draft | Fix event streaming for SDK clients configured for raw data. |
+| [Hessian’s oapi-codegen fork #1](https://github.com/hessianhq/oapi-codegen/pull/1) | Restore server-sent event flushing for parameterized or mixed-case media types. |
+| [Terminal CLI #21](https://github.com/terminal-api/terminal-cli/pull/21) | Reject missing values for non-boolean API options before making a request. |
+| [Daft #7779](https://github.com/Eventual-Inc/Daft/pull/7779) | Preserve grayscale image dimensions before Pillow conversion in the image classification path. |
+| [Cherry Studio #29910](https://github.com/CherryHQ/cherry-studio/pull/29910) · Draft | Prevent a pending custom color save from overwriting an avatar preset selection. |
 | [FastGPT #9247](https://github.com/labring/FastGPT/pull/9247) · Closed (unmerged) | Localize nested workflow errors without changing stored translation keys. |
 
 </details>

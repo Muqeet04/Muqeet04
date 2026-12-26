@@ -60,7 +60,7 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [ZenML #5603](https://github.com/zenml-io/zenml/pull/5603) | Correct mean average precision reporting at the requested overlap thresholds in the FiftyOne example. |
 | [Evidence #3405](https://github.com/evidence-dev/evidence/pull/3405) | Correct 100% stacked charts with custom tooltip fields; verified original amounts and counts in Chromium. |
 | [TwelveLabs #189](https://github.com/twelvelabs-io/twelvelabs-python/pull/189) | Correct sync/async Python SDK task polling examples and clarify search ranking. |
-| [RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084) | Preserve Markdown code blocks during delimiter splitting in the Go ingestion pipeline. |
+| [RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084) | Preserve Markdown code blocks in Go TokenChunker while retaining separate record-delimiter and token-capped splitting modes. |
 | [Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080) · Draft | Fix event streaming for SDK clients configured for raw data. |
 | [Hessian’s oapi-codegen fork #1](https://github.com/hessianhq/oapi-codegen/pull/1) | Restore server-sent event flushing for parameterized or mixed-case media types. |
 | [Terminal CLI #21](https://github.com/terminal-api/terminal-cli/pull/21) | Reject missing values for non-boolean API options before making a request. |

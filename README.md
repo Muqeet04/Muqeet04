@@ -50,7 +50,7 @@ Proposed a Convex adapter change that reduced the unminified browser ESM bundle 
 Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix.
 
 <details>
-<summary>More upstream pull requests (13)</summary>
+<summary>More upstream pull requests (19)</summary>
 
 | Project | Contribution |
 | :--- | :--- |
@@ -65,7 +65,13 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [Hessian’s oapi-codegen fork #1](https://github.com/hessianhq/oapi-codegen/pull/1) | Restore server-sent event flushing for parameterized or mixed-case media types. |
 | [Terminal CLI #21](https://github.com/terminal-api/terminal-cli/pull/21) | Reject missing values for non-boolean API options before making a request. |
 | [Daft #7779](https://github.com/Eventual-Inc/Daft/pull/7779) | Preserve grayscale image dimensions before Pillow conversion in the image classification path. |
-| [Cherry Studio #29910](https://github.com/CherryHQ/cherry-studio/pull/29910) · Draft | Prevent a pending custom color save from overwriting an avatar preset selection. |
+| [Cherry Studio #29910](https://github.com/CherryHQ/cherry-studio/pull/29910) · Open, reviewer-approved | Prevent a pending custom color save from overwriting an avatar preset selection; human review confirmed the fix and regression coverage. |
+| [Omnara #1092](https://github.com/omnara-ai/omnara/pull/1092) · Draft | Preserve JSON response handling for custom-tool lookup, recovery and result submission when the SDK defaults to text. |
+| [VESSL #14](https://github.com/vessl-ai/vessl-cloud-cookbook/pull/14) | Correct GPU benchmark timing, token counts, prompt validation and A100 cost normalization; verified with deterministic offline tests. |
+| [SearchMIRA #1](https://github.com/SearchMIRA/Email_Assets/pull/1) | Make GIF size checks consistent for uppercase and mixed-case file extensions. |
+| [Upstage MCP #25](https://github.com/UpstageAI/mcp-upstage/pull/25) | Preserve document outputs, handle inline schemas and keep startup messages out of JSON-RPC stdout; tested with synthetic inputs. |
+| [PyMilvus #4058](https://github.com/milvus-io/pymilvus/pull/4058) | Support unfiltered async alias listing while retaining validation for collection names and timeouts. |
+| [Webiny #6500](https://github.com/webiny/webiny-js/pull/6500) | Exclude retired Claude models from the catalog and fallback lists without silently switching existing presets. |
 | [FastGPT #9247](https://github.com/labring/FastGPT/pull/9247) · Closed (unmerged) | Localize nested workflow errors without changing stored translation keys. |
 
 </details>
@@ -75,6 +81,8 @@ These are upstream submissions; links show their current review and merge status
 ## 03 / Additional research
 
 **[Skin Lesion Classification](https://github.com/Muqeet04/skin-lesion-classification-ham10000)** — EfficientNetB3 prototype for seven HAM10000 classes, with Grad-CAM visualizations. The project reports 82.8% accuracy on a lesion-level held-out test set. Research prototype, not a clinical tool.
+
+**[Crossing Lab](https://github.com/Muqeet04/crossing-lab)** — Vehicle-counting audit using public research footage and cached detections. In one clip, 23 predicted and 23 annotated crossings concealed one missed and one extra event. The [ServiceWatch Footfall replay](https://github.com/Muqeet04/servicewatch-footfall) explores a related counting problem on synthetic tracks. Both are independent experiments, not field deployments.
 
 ## 04 / Technical skills
 

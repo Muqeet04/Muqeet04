@@ -41,6 +41,12 @@ Hands-on Qiskit experiments comparing superposition, interference, Bell pairs an
 
 ## 02 / Open-source engineering
 
+**Merged upstream (3 of 36 submitted pull requests)**
+
+- **[Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080)** — Preserve SDK event streaming for clients configured for raw data. The maintainer accepted the fix and its dedicated regression test.
+- **[Omnara #1092](https://github.com/omnara-ai/omnara/pull/1092)** — Preserve JSON handling for custom-tool worker operations. Regression coverage checks lookup, recovery and result validation; 303 SDK tests passed in an isolated local run.
+- **[SumitUp AI #17](https://github.com/SumitUp-AI/sumitup-ai-meet/pull/17)** — Limit meeting-chat retrieval to the latest four messages plus a saved summary, retaining older messages if summarization fails.
+
 **[Autumn #93](https://github.com/useautumn/typescript/pull/93) · Open**
 
 Proposed a Convex adapter change that reduced the unminified browser ESM bundle from about 920 KB to 146 KB (**84% smaller in a local benchmark**). All 333 mocked compatibility cases matched the published adapter.
@@ -50,7 +56,7 @@ Proposed a Convex adapter change that reduced the unminified browser ESM bundle 
 Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix.
 
 <details>
-<summary>More upstream pull requests (19)</summary>
+<summary>More upstream pull requests (31)</summary>
 
 | Project | Contribution |
 | :--- | :--- |
@@ -60,23 +66,35 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [ZenML #5603](https://github.com/zenml-io/zenml/pull/5603) | Correct mean average precision reporting at the requested overlap thresholds in the FiftyOne example. |
 | [Evidence #3405](https://github.com/evidence-dev/evidence/pull/3405) | Correct 100% stacked charts with custom tooltip fields; verified original amounts and counts in Chromium. |
 | [TwelveLabs #189](https://github.com/twelvelabs-io/twelvelabs-python/pull/189) | Correct sync/async Python SDK task polling examples and clarify search ranking. |
-| [RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084) | Preserve Markdown code blocks in Go TokenChunker while retaining separate record-delimiter and token-capped splitting modes. |
-| [Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080) · Draft | Fix event streaming for SDK clients configured for raw data. |
+| [RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084) · Open, changes requested | Preserve Markdown code blocks in Go TokenChunker while retaining separate record-delimiter and token-capped splitting modes. |
 | [Hessian’s oapi-codegen fork #1](https://github.com/hessianhq/oapi-codegen/pull/1) | Restore server-sent event flushing for parameterized or mixed-case media types. |
 | [Terminal CLI #21](https://github.com/terminal-api/terminal-cli/pull/21) | Reject missing values for non-boolean API options before making a request. |
 | [Daft #7779](https://github.com/Eventual-Inc/Daft/pull/7779) | Preserve grayscale image dimensions before Pillow conversion in the image classification path. |
 | [Cherry Studio #29910](https://github.com/CherryHQ/cherry-studio/pull/29910) · Open, reviewer-approved | Prevent a pending custom color save from overwriting an avatar preset selection; human review confirmed the fix and regression coverage. |
-| [Omnara #1092](https://github.com/omnara-ai/omnara/pull/1092) · Draft | Preserve JSON response handling for custom-tool lookup, recovery and result submission when the SDK defaults to text. |
 | [VESSL #14](https://github.com/vessl-ai/vessl-cloud-cookbook/pull/14) | Correct GPU benchmark timing, token counts, prompt validation and A100 cost normalization; verified with deterministic offline tests. |
 | [SearchMIRA #1](https://github.com/SearchMIRA/Email_Assets/pull/1) | Make GIF size checks consistent for uppercase and mixed-case file extensions. |
 | [Upstage MCP #25](https://github.com/UpstageAI/mcp-upstage/pull/25) | Preserve document outputs, handle inline schemas and keep startup messages out of JSON-RPC stdout; tested with synthetic inputs. |
 | [PyMilvus #4058](https://github.com/milvus-io/pymilvus/pull/4058) | Support unfiltered async alias listing while retaining validation for collection names and timeouts. |
 | [Webiny #6500](https://github.com/webiny/webiny-js/pull/6500) | Exclude retired Claude models from the catalog and fallback lists without silently switching existing presets. |
+| [Rivet #6127](https://github.com/rivet-dev/rivet/pull/6127) | Correct setup and startup for nine workspace examples; all nine ran locally on Engine 3.1.6. |
+| [Convoy #2936](https://github.com/frain-dev/convoy/pull/2936) | Support PostgreSQL and Redis Unix-socket configuration; checked locally with TCP disabled. |
+| [MemOS #2839](https://github.com/MemTensor/MemOS/pull/2839) | Preserve source conversation text for serialized memory candidates in the reranker. |
+| [Notesnook Importer #371](https://github.com/streetwriters/notesnook-importer/pull/371) | Preserve scheduled Evernote reminders during ENEX import. |
+| [Unlayer React Email Editor #550](https://github.com/unlayer/react-email-editor/pull/550) | Compare complete resolved embed URLs to avoid redundant or incorrectly skipped script loading. |
+| [Ksoup #131](https://github.com/fleeksoft/ksoup/pull/131) · Open, follow-up requested | Correct relative URL resolution. |
+| [GleamHRM #144](https://github.com/glowlogix/gleamhrm/pull/144) | Align monthly absence counts with employee joining dates. |
+| [Redmine Mentions #81](https://github.com/arkhitech/redmine_mentions/pull/81) | Improve exact project-user mention matching. |
+| [Cam Feed AI Classifier #1](https://github.com/datumbrain/cam-feed-ai-classifier/pull/1) | Reset pose confidence for people away from desks; verified with synthetic detections. |
+| [IPGeolocation MCP #178](https://github.com/IPGeolocation/ipgeolocation-io-mcp/pull/178) | Validate coordinate strings consistently before requests. |
+| [Sagawise #43](https://github.com/venturenox/sagawise/pull/43) | Validate publish payloads locally in the Python SDK. |
+| [RipeSeed #150](https://github.com/RipeSeed/ask-ripeseed/pull/150) | Preserve Unicode graphemes when truncating chat titles. |
+| [Prixite Zulip MCP #2](https://github.com/prixite/zulip-mcp/pull/2) | Avoid an unnecessary wait when the rate-limit retry budget is exhausted. |
+| [Tensor Labs #1](https://github.com/tensorlabs-io/llm-evaluation/pull/1) | Correct ROUGE-1 recall for repeated reference tokens. |
 | [FastGPT #9247](https://github.com/labring/FastGPT/pull/9247) · Closed (unmerged) | Localize nested workflow errors without changing stored translation keys. |
 
 </details>
 
-These are upstream submissions; links show their current review and merge status.
+These are upstream submissions, not all merged. Links show their current review and merge status.
 
 ## 03 / Additional research
 

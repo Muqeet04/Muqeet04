@@ -41,11 +41,15 @@ Hands-on Qiskit experiments comparing superposition, interference, Bell pairs an
 
 ## 02 / Open-source engineering
 
-**Merged upstream (3 of 36 submitted pull requests)**
+**Merged upstream (7 of 47 submitted pull requests across 41 repositories)**
 
 - **[Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080)** — Preserve SDK event streaming for clients configured for raw data. The maintainer accepted the fix and its dedicated regression test.
 - **[Omnara #1092](https://github.com/omnara-ai/omnara/pull/1092)** — Preserve JSON handling for custom-tool worker operations. Regression coverage checks lookup, recovery and result validation; 303 SDK tests passed in an isolated local run.
 - **[SumitUp AI #17](https://github.com/SumitUp-AI/sumitup-ai-meet/pull/17)** — Limit meeting-chat retrieval to the latest four messages plus a saved summary, retaining older messages if summarization fails.
+- **[Redmine Mentions #81](https://github.com/arkhitech/redmine_mentions/pull/81)** — Correct exact project-user mention matching; five standalone Ruby regression tests checked notification selection.
+- **[Omnara #1109](https://github.com/omnara-ai/omnara/pull/1109)** — Preserve complete Unicode code points in tool previews when truncating labels; all 12 focused tool-label tests passed.
+- **[Dreamshift #8885](https://github.com/dreamshiftdev/dreamshift/pull/8885)** — Correct the Inbox calendar heading across New Year by comparing years in the display time zone. Codex-assisted verification included 2,205 web tests and a local Chromium reproduction.
+- **[RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084)** — Preserve Markdown code blocks in Go TokenChunker without changing prose delimiter behavior or the existing oversized-block token cap; parser-to-chunker regression coverage.
 
 **[Autumn #93](https://github.com/useautumn/typescript/pull/93) · Open**
 
@@ -56,7 +60,7 @@ Proposed a Convex adapter change that reduced the unminified browser ESM bundle 
 Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix.
 
 <details>
-<summary>More upstream pull requests (31)</summary>
+<summary>More upstream pull requests (38)</summary>
 
 | Project | Contribution |
 | :--- | :--- |
@@ -66,7 +70,6 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [ZenML #5603](https://github.com/zenml-io/zenml/pull/5603) | Correct mean average precision reporting at the requested overlap thresholds in the FiftyOne example. |
 | [Evidence #3405](https://github.com/evidence-dev/evidence/pull/3405) | Correct 100% stacked charts with custom tooltip fields; verified original amounts and counts in Chromium. |
 | [TwelveLabs #189](https://github.com/twelvelabs-io/twelvelabs-python/pull/189) | Correct sync/async Python SDK task polling examples and clarify search ranking. |
-| [RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084) · Open, changes requested | Preserve Markdown code blocks in Go TokenChunker while retaining separate record-delimiter and token-capped splitting modes. |
 | [Hessian’s oapi-codegen fork #1](https://github.com/hessianhq/oapi-codegen/pull/1) | Restore server-sent event flushing for parameterized or mixed-case media types. |
 | [Terminal CLI #21](https://github.com/terminal-api/terminal-cli/pull/21) | Reject missing values for non-boolean API options before making a request. |
 | [Daft #7779](https://github.com/Eventual-Inc/Daft/pull/7779) | Preserve grayscale image dimensions before Pillow conversion in the image classification path. |
@@ -83,13 +86,21 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [Unlayer React Email Editor #550](https://github.com/unlayer/react-email-editor/pull/550) | Compare complete resolved embed URLs to avoid redundant or incorrectly skipped script loading. |
 | [Ksoup #131](https://github.com/fleeksoft/ksoup/pull/131) · Open, follow-up requested | Correct relative URL resolution. |
 | [GleamHRM #144](https://github.com/glowlogix/gleamhrm/pull/144) | Align monthly absence counts with employee joining dates. |
-| [Redmine Mentions #81](https://github.com/arkhitech/redmine_mentions/pull/81) | Improve exact project-user mention matching. |
 | [Cam Feed AI Classifier #1](https://github.com/datumbrain/cam-feed-ai-classifier/pull/1) | Reset pose confidence for people away from desks; verified with synthetic detections. |
 | [IPGeolocation MCP #178](https://github.com/IPGeolocation/ipgeolocation-io-mcp/pull/178) | Validate coordinate strings consistently before requests. |
 | [Sagawise #43](https://github.com/venturenox/sagawise/pull/43) | Validate publish payloads locally in the Python SDK. |
 | [RipeSeed #150](https://github.com/RipeSeed/ask-ripeseed/pull/150) | Preserve Unicode graphemes when truncating chat titles. |
 | [Prixite Zulip MCP #2](https://github.com/prixite/zulip-mcp/pull/2) | Avoid an unnecessary wait when the rate-limit retry budget is exhausted. |
 | [Tensor Labs #1](https://github.com/tensorlabs-io/llm-evaluation/pull/1) | Correct ROUGE-1 recall for repeated reference tokens. |
+| [OpenSourceBilling #137](https://github.com/vteams/open-source-billing/pull/137) | Group weekly project tasks by ISO week-year to keep New Year dates in the correct week. |
+| [Backend.AI #18358](https://github.com/lablup/backend.ai/pull/18358) | Preserve model-service startup error reporting through cleanup and lifecycle handling. |
+| [Graphify #6408](https://github.com/Graphify-Labs/graphify/pull/6408) | Add a dependency-ordered onboarding walkthrough to wiki export; includes focused tests and deterministic local graph output. |
+| [Voice Studio #46](https://github.com/msrbuilds/voice-studio/pull/46) | Preserve literal transcript text in WebVTT exports; validated synthetic cues with a parser. |
+| [MiniMax MCP #114](https://github.com/MiniMax-AI/MiniMax-MCP/pull/114) | Preserve the MIME type of local video first frames; verified with mocked requests. |
+| [CommandCode Desktop #229](https://github.com/CommandCodeAI/desktop/pull/229) | Report the exact pinned release when an installer package is missing. |
+| [DigitalOcean PyDO #928](https://github.com/digitalocean/pydo/pull/928) | Support bare carriage returns in synchronous and asynchronous server-sent event streams. |
+| [ClassifAI #1340](https://github.com/10up/classifai/pull/1340) | Return empty content when the available token budget is exhausted. |
+| [Nebula Python #437](https://github.com/vesoft-inc/nebula-python/pull/437) | Stop result printing after an error or empty result; tested with synthetic responses. |
 | [FastGPT #9247](https://github.com/labring/FastGPT/pull/9247) · Closed (unmerged) | Localize nested workflow errors without changing stored translation keys. |
 
 </details>

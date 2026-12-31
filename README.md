@@ -41,7 +41,7 @@ Hands-on Qiskit experiments comparing superposition, interference, Bell pairs an
 
 ## 02 / Open-source engineering
 
-**Merged upstream (7 of 47 submitted pull requests across 41 repositories)**
+**Merged upstream (7 of 58 submitted pull requests across 52 repositories)**
 
 - **[Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080)** — Preserve SDK event streaming for clients configured for raw data. The maintainer accepted the fix and its dedicated regression test.
 - **[Omnara #1092](https://github.com/omnara-ai/omnara/pull/1092)** — Preserve JSON handling for custom-tool worker operations. Regression coverage checks lookup, recovery and result validation; 303 SDK tests passed in an isolated local run.
@@ -49,7 +49,7 @@ Hands-on Qiskit experiments comparing superposition, interference, Bell pairs an
 - **[Redmine Mentions #81](https://github.com/arkhitech/redmine_mentions/pull/81)** — Correct exact project-user mention matching; five standalone Ruby regression tests checked notification selection.
 - **[Omnara #1109](https://github.com/omnara-ai/omnara/pull/1109)** — Preserve complete Unicode code points in tool previews when truncating labels; all 12 focused tool-label tests passed.
 - **[Dreamshift #8885](https://github.com/dreamshiftdev/dreamshift/pull/8885)** — Correct the Inbox calendar heading across New Year by comparing years in the display time zone. Codex-assisted verification included 2,205 web tests and a local Chromium reproduction.
-- **[RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084)** — Preserve Markdown code blocks in Go TokenChunker without changing prose delimiter behavior or the existing oversized-block token cap; parser-to-chunker regression coverage.
+- **[RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084)** — Preserve Markdown code blocks in Go TokenChunker without changing prose delimiter behavior or the existing oversized-block token cap; parser-to-chunker regression coverage; included in the [December 30 nightly source](https://github.com/infiniflow/ragflow/blob/7f054ec/internal/ingestion/component/chunker/token_enhanced_test.go).
 
 **[Autumn #93](https://github.com/useautumn/typescript/pull/93) · Open**
 
@@ -60,7 +60,7 @@ Proposed a Convex adapter change that reduced the unminified browser ESM bundle 
 Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix.
 
 <details>
-<summary>More upstream pull requests (38)</summary>
+<summary>More upstream pull requests (49)</summary>
 
 | Project | Contribution |
 | :--- | :--- |
@@ -79,7 +79,7 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [Upstage MCP #25](https://github.com/UpstageAI/mcp-upstage/pull/25) | Preserve document outputs, handle inline schemas and keep startup messages out of JSON-RPC stdout; tested with synthetic inputs. |
 | [PyMilvus #4058](https://github.com/milvus-io/pymilvus/pull/4058) | Support unfiltered async alias listing while retaining validation for collection names and timeouts. |
 | [Webiny #6500](https://github.com/webiny/webiny-js/pull/6500) | Exclude retired Claude models from the catalog and fallback lists without silently switching existing presets. |
-| [Rivet #6127](https://github.com/rivet-dev/rivet/pull/6127) | Correct setup and startup for nine workspace examples; all nine ran locally on Engine 3.1.6. |
+| [Rivet #6127](https://github.com/rivet-dev/rivet/pull/6127) | Propose setup and startup corrections for nine workspace examples; project feedback confirmed two issues and indicated they will be handled internally. |
 | [Convoy #2936](https://github.com/frain-dev/convoy/pull/2936) | Support PostgreSQL and Redis Unix-socket configuration; checked locally with TCP disabled. |
 | [MemOS #2839](https://github.com/MemTensor/MemOS/pull/2839) | Preserve source conversation text for serialized memory candidates in the reranker. |
 | [Notesnook Importer #371](https://github.com/streetwriters/notesnook-importer/pull/371) | Preserve scheduled Evernote reminders during ENEX import. |
@@ -101,6 +101,17 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [DigitalOcean PyDO #928](https://github.com/digitalocean/pydo/pull/928) | Support bare carriage returns in synchronous and asynchronous server-sent event streams. |
 | [ClassifAI #1340](https://github.com/10up/classifai/pull/1340) | Return empty content when the available token budget is exhausted. |
 | [Nebula Python #437](https://github.com/vesoft-inc/nebula-python/pull/437) | Stop result printing after an error or empty result; tested with synthetic responses. |
+| [Automattic Juice #750](https://github.com/Automattic/juice/pull/750) | Use decimal output for non-positive alphabetic CSS counters; PR reports 370 passing Node tests. |
+| [Easy Digital Downloads #9863](https://github.com/awesomemotive/easy-digital-downloads/pull/9863) | Choose the higher-contrast black or white text for automatically styled buttons; verified with focused local WordPress tests. |
+| [Rich Snippets #312](https://github.com/brainstormforce/all-in-one-schemaorg-rich-snippets/pull/312) | Validate video duration consistently in JSON-LD and microdata, including zero and malformed inputs. |
+| [SerpApi Python #63](https://github.com/serpapi/serpapi-python/pull/63) | Return raw text for non-object JSON in synchronous and asynchronous SDK responses; 221 selected offline tests passed. |
+| [mlop #12](https://github.com/mlop-ai/mlop/pull/12) | Support Mask R-CNN and indirect PyTorch module subclasses in model tracking; checked with synthetic CPU inference and training. |
+| [Frappe Manager #580](https://github.com/rtCamp/Frappe-Manager/pull/580) | Reject requested Python version ranges beginning at or above Frappe’s exclusive upper bound; 66 focused tests passed. |
+| [WP Search with Algolia #599](https://github.com/WebDevStudios/wp-search-with-algolia/pull/599) | Keep UTF-8 characters intact when splitting indexed post content; checked 204 local helper cases. |
+| [Remote JSON Schema Form #285](https://github.com/remoteoss/json-schema-form/pull/285) | Skip unnecessary grapheme segmentation when no length constraint is present, retaining pattern and format validation. |
+| [BISHENG #3103](https://github.com/dataelement/bisheng/pull/3103) | Preserve literal trailing hashes in Markdown headings and inherited navigation paths; covered by local parser tests. |
+| [Pulse AI Python #5](https://github.com/Pulse-Software-Corp/pulse-ai-python/pull/5) | Encode multipart JSON fields as UTF-8 bytes for older HTTPX releases; verified offline across dependency versions. |
+| [Delivery Hero Helm Charts #880](https://github.com/deliveryhero/helm-charts/pull/880) | Migrate the MLflow autoscaler to autoscaling/v2; verified local Helm manifests and lint, not a live cluster. |
 | [FastGPT #9247](https://github.com/labring/FastGPT/pull/9247) · Closed (unmerged) | Localize nested workflow errors without changing stored translation keys. |
 
 </details>
@@ -112,6 +123,8 @@ These are upstream submissions, not all merged. Links show their current review 
 **[Skin Lesion Classification](https://github.com/Muqeet04/skin-lesion-classification-ham10000)** — EfficientNetB3 prototype for seven HAM10000 classes, with Grad-CAM visualizations. The project reports 82.8% accuracy on a lesion-level held-out test set. Research prototype, not a clinical tool.
 
 **[Crossing Lab](https://github.com/Muqeet04/crossing-lab)** — Vehicle-counting audit using public research footage and cached detections. In one clip, 23 predicted and 23 annotated crossings concealed one missed and one extra event. The [ServiceWatch Footfall replay](https://github.com/Muqeet04/servicewatch-footfall) explores a related counting problem on synthetic tracks. Both are independent experiments, not field deployments.
+
+**[Signal Check](https://github.com/Muqeet04/signal-check)** — Independent vehicle-zone alert study on annotated road-camera footage. Motion-based sampling retained every baseline-matched event across four validation clips while reducing detector calls from 400 to 340; interruption replays expose missed-event tradeoffs. [Follow-up results](https://github.com/Muqeet04/signal-check/blob/main/follow-up.md) are local experiments, not production performance.
 
 ## 04 / Technical skills
 

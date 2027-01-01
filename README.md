@@ -41,7 +41,7 @@ Hands-on Qiskit experiments comparing superposition, interference, Bell pairs an
 
 ## 02 / Open-source engineering
 
-**Merged upstream (7 of 58 submitted pull requests across 52 repositories)**
+**Merged upstream (8 of 70 submitted pull requests across 63 repositories)**
 
 - **[Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080)** — Preserve SDK event streaming for clients configured for raw data. The maintainer accepted the fix and its dedicated regression test.
 - **[Omnara #1092](https://github.com/omnara-ai/omnara/pull/1092)** — Preserve JSON handling for custom-tool worker operations. Regression coverage checks lookup, recovery and result validation; 303 SDK tests passed in an isolated local run.
@@ -50,6 +50,9 @@ Hands-on Qiskit experiments comparing superposition, interference, Bell pairs an
 - **[Omnara #1109](https://github.com/omnara-ai/omnara/pull/1109)** — Preserve complete Unicode code points in tool previews when truncating labels; all 12 focused tool-label tests passed.
 - **[Dreamshift #8885](https://github.com/dreamshiftdev/dreamshift/pull/8885)** — Correct the Inbox calendar heading across New Year by comparing years in the display time zone. Codex-assisted verification included 2,205 web tests and a local Chromium reproduction.
 - **[RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084)** — Preserve Markdown code blocks in Go TokenChunker without changing prose delimiter behavior or the existing oversized-block token cap; parser-to-chunker regression coverage; included in the [December 30 nightly source](https://github.com/infiniflow/ragflow/blob/7f054ec/internal/ingestion/component/chunker/token_enhanced_test.go).
+- **[IPGeolocation MCP #178](https://github.com/IPGeolocation/ipgeolocation-io-mcp/pull/178)** — Validate coordinate strings consistently before requests. A maintainer confirmed the regression tests caught the problem and passed after the fix.
+
+All three Omnara fixes are credited in the [cluster v0.2.44 release](https://github.com/omnara-ai/omnara/releases/tag/cluster-v0.2.44).
 
 **[Autumn #93](https://github.com/useautumn/typescript/pull/93) · Open**
 
@@ -57,10 +60,10 @@ Proposed a Convex adapter change that reduced the unminified browser ESM bundle 
 
 **[ZenML #5595](https://github.com/zenml-io/zenml/pull/5595) · Open**
 
-Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix.
+Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix. A reviewer independently confirmed nested tuples load again; the PR remains open.
 
 <details>
-<summary>More upstream pull requests (49)</summary>
+<summary>More upstream pull requests (60)</summary>
 
 | Project | Contribution |
 | :--- | :--- |
@@ -78,7 +81,7 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [SearchMIRA #1](https://github.com/SearchMIRA/Email_Assets/pull/1) | Make GIF size checks consistent for uppercase and mixed-case file extensions. |
 | [Upstage MCP #25](https://github.com/UpstageAI/mcp-upstage/pull/25) | Preserve document outputs, handle inline schemas and keep startup messages out of JSON-RPC stdout; tested with synthetic inputs. |
 | [PyMilvus #4058](https://github.com/milvus-io/pymilvus/pull/4058) | Support unfiltered async alias listing while retaining validation for collection names and timeouts. |
-| [Webiny #6500](https://github.com/webiny/webiny-js/pull/6500) | Exclude retired Claude models from the catalog and fallback lists without silently switching existing presets. |
+| [Webiny #6500](https://github.com/webiny/webiny-js/pull/6500) · Closed (unmerged) | Reported retired models remaining selectable; the maintainer acknowledged the issue and plans to update the centralized catalog. |
 | [Rivet #6127](https://github.com/rivet-dev/rivet/pull/6127) | Propose setup and startup corrections for nine workspace examples; project feedback confirmed two issues and indicated they will be handled internally. |
 | [Convoy #2936](https://github.com/frain-dev/convoy/pull/2936) | Support PostgreSQL and Redis Unix-socket configuration; checked locally with TCP disabled. |
 | [MemOS #2839](https://github.com/MemTensor/MemOS/pull/2839) | Preserve source conversation text for serialized memory candidates in the reranker. |
@@ -87,7 +90,6 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [Ksoup #131](https://github.com/fleeksoft/ksoup/pull/131) · Open, follow-up requested | Correct relative URL resolution. |
 | [GleamHRM #144](https://github.com/glowlogix/gleamhrm/pull/144) | Align monthly absence counts with employee joining dates. |
 | [Cam Feed AI Classifier #1](https://github.com/datumbrain/cam-feed-ai-classifier/pull/1) | Reset pose confidence for people away from desks; verified with synthetic detections. |
-| [IPGeolocation MCP #178](https://github.com/IPGeolocation/ipgeolocation-io-mcp/pull/178) | Validate coordinate strings consistently before requests. |
 | [Sagawise #43](https://github.com/venturenox/sagawise/pull/43) | Validate publish payloads locally in the Python SDK. |
 | [RipeSeed #150](https://github.com/RipeSeed/ask-ripeseed/pull/150) | Preserve Unicode graphemes when truncating chat titles. |
 | [Prixite Zulip MCP #2](https://github.com/prixite/zulip-mcp/pull/2) | Avoid an unnecessary wait when the rate-limit retry budget is exhausted. |
@@ -103,7 +105,7 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [Nebula Python #437](https://github.com/vesoft-inc/nebula-python/pull/437) | Stop result printing after an error or empty result; tested with synthetic responses. |
 | [Automattic Juice #750](https://github.com/Automattic/juice/pull/750) | Use decimal output for non-positive alphabetic CSS counters; PR reports 370 passing Node tests. |
 | [Easy Digital Downloads #9863](https://github.com/awesomemotive/easy-digital-downloads/pull/9863) | Choose the higher-contrast black or white text for automatically styled buttons; verified with focused local WordPress tests. |
-| [Rich Snippets #312](https://github.com/brainstormforce/all-in-one-schemaorg-rich-snippets/pull/312) | Validate video duration consistently in JSON-LD and microdata, including zero and malformed inputs. |
+| [Rich Snippets #312](https://github.com/brainstormforce/all-in-one-schemaorg-rich-snippets/pull/312) · Closed (unmerged) | Proposed video duration validation; the maintainers credited and carried the approach forward in their merged [replacement #313](https://github.com/brainstormforce/all-in-one-schemaorg-rich-snippets/pull/313). |
 | [SerpApi Python #63](https://github.com/serpapi/serpapi-python/pull/63) | Return raw text for non-object JSON in synchronous and asynchronous SDK responses; 221 selected offline tests passed. |
 | [mlop #12](https://github.com/mlop-ai/mlop/pull/12) | Support Mask R-CNN and indirect PyTorch module subclasses in model tracking; checked with synthetic CPU inference and training. |
 | [Frappe Manager #580](https://github.com/rtCamp/Frappe-Manager/pull/580) | Reject requested Python version ranges beginning at or above Frappe’s exclusive upper bound; 66 focused tests passed. |
@@ -112,6 +114,18 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [BISHENG #3103](https://github.com/dataelement/bisheng/pull/3103) | Preserve literal trailing hashes in Markdown headings and inherited navigation paths; covered by local parser tests. |
 | [Pulse AI Python #5](https://github.com/Pulse-Software-Corp/pulse-ai-python/pull/5) | Encode multipart JSON fields as UTF-8 bytes for older HTTPX releases; verified offline across dependency versions. |
 | [Delivery Hero Helm Charts #880](https://github.com/deliveryhero/helm-charts/pull/880) | Migrate the MLflow autoscaler to autoscaling/v2; verified local Helm manifests and lint, not a live cluster. |
+| [ElevenLabs Python #1004](https://github.com/elevenlabs/elevenlabs-python/pull/1004) | Interpret timezone-free HTTP Retry-After dates as UTC; 27 focused tests passed in each of three local time zones. |
+| [Roboflow Supervision #3583](https://github.com/roboflow/supervision/pull/3583) | Add optional padding to preserve odd-sized video frames; 322 local video tests passed with OpenCV. |
+| [Replit Python #267](https://github.com/replit/replit-py/pull/267) | Preserve observed-list mutation callbacks after in-place repetition; verified with offline regression tests. |
+| [Cua #11601](https://github.com/trycua/cua/pull/11601) · Draft | Skip image-free rows in fullscreen trace navigation; 28 local trace-viewer tests passed. |
+| [Cua #11602](https://github.com/trycua/cua/pull/11602) · Draft | Keep fullscreen timeline width in sync with screenshots; verified with synthetic traces in local Chromium. |
+| [TDengine Driver Go #386](https://github.com/taosdata/driver-go/pull/386) | Correct millisecond and microsecond timestamp conversion across wide date ranges; 104 selected local tests passed. |
+| [Nextcloud Recognize #1679](https://github.com/nextcloud/recognize/pull/1679) | Show recent file-processing errors in admin settings; synthetic local verification and four new tests passed, with the same 67 nonpassing tests as upstream. |
+| [Greptime PromQL Parser #168](https://github.com/GreptimeTeam/promql-parser/pull/168) | Preserve label names when formatting OR selectors; local Rust tests, formatting and lint passed. |
+| [Toptal Keycodes #373](https://github.com/toptal/keycodes/pull/373) | Show descriptions for uppercase letter keys; all 21 local utility tests passed. |
+| [Deepgram Python Captions #28](https://github.com/deepgram/deepgram-python-captions/pull/28) | Preserve the original transcript during SRT and WebVTT export; all 50 local tests passed. |
+| [Shopify Toxiproxy #859](https://github.com/Shopify/toxiproxy/pull/859) | Preserve Go client error wrapping for callers; local client tests and vet passed. |
+| [AssemblyAI Python #442](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/442) | Merge custom spelling rules before serialization to avoid redundant entries; 1,283 local unit tests passed. |
 | [FastGPT #9247](https://github.com/labring/FastGPT/pull/9247) · Closed (unmerged) | Localize nested workflow errors without changing stored translation keys. |
 
 </details>
@@ -125,6 +139,8 @@ These are upstream submissions, not all merged. Links show their current review 
 **[Crossing Lab](https://github.com/Muqeet04/crossing-lab)** — Vehicle-counting audit using public research footage and cached detections. In one clip, 23 predicted and 23 annotated crossings concealed one missed and one extra event. The [ServiceWatch Footfall replay](https://github.com/Muqeet04/servicewatch-footfall) explores a related counting problem on synthetic tracks. Both are independent experiments, not field deployments.
 
 **[Signal Check](https://github.com/Muqeet04/signal-check)** — Independent vehicle-zone alert study on annotated road-camera footage. Motion-based sampling retained every baseline-matched event across four validation clips while reducing detector calls from 400 to 340; interruption replays expose missed-event tradeoffs. [Follow-up results](https://github.com/Muqeet04/signal-check/blob/main/follow-up.md) are local experiments, not production performance.
+
+**[Cut Check](https://github.com/Muqeet04/cut-check)** — Independent video-analysis study using public demo material and a synthetic timing benchmark. Tests examine edge contact, frame alignment and caption timing; the results describe local experiments, not defects proven in a production renderer.
 
 ## 04 / Technical skills
 

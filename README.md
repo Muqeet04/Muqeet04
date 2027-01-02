@@ -139,14 +139,14 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [Karapace #1449](https://github.com/Aiven-Open/karapace/pull/1449) | Honor requested JSON indentation and spacing; all 30 focused tests passed. |
 | [Awesome SaaS #94](https://github.com/Alchemyst-ai/awesome-saas/pull/94) | Read all leaderboard search pages and preserve output on API errors; checked against synthetic responses. |
 | [LanceDB #7758](https://github.com/lancedb/lancedb/pull/7758) | Use bounded range reads for BlobReader lines; a local loopback replay reduced 257 requests to one, with 23 focused tests passing. |
-| [Ultralytics #28144](https://github.com/ultralytics/ultralytics/pull/28144) | Accept UTF-8 byte-order marks in CSV, TXT and stream source lists; the project team confirmed the cause and approach in [issue #28143](https://github.com/ultralytics/ultralytics/issues/28143#issuecomment-8296131642). Still open. |
+| [Ultralytics #28144](https://github.com/ultralytics/ultralytics/pull/28144) · Closed (unmerged) | Proposed UTF-8 BOM handling in CSV, TXT and stream source lists; the project team confirmed the cause, but [the maintainer declined a piecemeal restoration](https://github.com/ultralytics/ultralytics/pull/28144#issuecomment-8302019332). |
 | [Braintrust Python SDK #1401](https://github.com/braintrustdata/braintrust-sdk-python/pull/1401) | Distinguish explicit null values from missing fields in eval row filters; 195 focused tests passed, 5 skipped. |
 | [dateparser #1734](https://github.com/scrapinghub/dateparser/pull/1734) · Closed (unmerged) | Proposed preserving source positions for appended time spans; closed without merge. |
 | [FastGPT #9247](https://github.com/labring/FastGPT/pull/9247) · Closed (unmerged) | Localize nested workflow errors without changing stored translation keys. |
 
 </details>
 
-These are upstream submissions, not all merged. As of January 2, 2027: 9 merged, 72 open (including 2 drafts), and 4 closed without merge. Links show their current review and merge status.
+These are upstream submissions, not all merged. As of January 2, 2027: 9 merged, 71 open (including 2 drafts), and 5 closed without merge. Links show their current review and merge status.
 
 ## 03 / Additional research
 

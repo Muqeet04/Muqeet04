@@ -41,7 +41,7 @@ Hands-on Qiskit experiments comparing superposition, interference, Bell pairs an
 
 ## 02 / Open-source engineering
 
-**Merged upstream (8 of 70 submitted pull requests across 63 repositories)**
+**Merged upstream (9 of 85 submitted pull requests across 78 repositories)**
 
 - **[Omnara #1080](https://github.com/omnara-ai/omnara/pull/1080)** — Preserve SDK event streaming for clients configured for raw data. The maintainer accepted the fix and its dedicated regression test.
 - **[Omnara #1092](https://github.com/omnara-ai/omnara/pull/1092)** — Preserve JSON handling for custom-tool worker operations. Regression coverage checks lookup, recovery and result validation; 303 SDK tests passed in an isolated local run.
@@ -51,6 +51,8 @@ Hands-on Qiskit experiments comparing superposition, interference, Bell pairs an
 - **[Dreamshift #8885](https://github.com/dreamshiftdev/dreamshift/pull/8885)** — Correct the Inbox calendar heading across New Year by comparing years in the display time zone. Codex-assisted verification included 2,205 web tests and a local Chromium reproduction.
 - **[RAGFlow #24084](https://github.com/infiniflow/ragflow/pull/24084)** — Preserve Markdown code blocks in Go TokenChunker without changing prose delimiter behavior or the existing oversized-block token cap; parser-to-chunker regression coverage; included in the [December 30 nightly source](https://github.com/infiniflow/ragflow/blob/7f054ec/internal/ingestion/component/chunker/token_enhanced_test.go).
 - **[IPGeolocation MCP #178](https://github.com/IPGeolocation/ipgeolocation-io-mcp/pull/178)** — Validate coordinate strings consistently before requests. A maintainer confirmed the regression tests caught the problem and passed after the fix.
+
+- **[Ksoup #131](https://github.com/fleeksoft/ksoup/pull/131)** — Correct relative URL resolution when colons appear in paths, queries or fragments; merged into the development branch with regression coverage.
 
 All three Omnara fixes are credited in the [cluster v0.2.44 release](https://github.com/omnara-ai/omnara/releases/tag/cluster-v0.2.44).
 
@@ -63,7 +65,7 @@ Proposed a Convex adapter change that reduced the unminified browser ESM bundle 
 Proposed a fix for loading sets containing nested tuples. Added regression coverage, ran 53 materializer tests successfully, and verified that previously saved artifacts loaded correctly with the fix. A reviewer independently confirmed nested tuples load again; the PR remains open.
 
 <details>
-<summary>More upstream pull requests (60)</summary>
+<summary>More upstream pull requests (74)</summary>
 
 | Project | Contribution |
 | :--- | :--- |
@@ -87,7 +89,6 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [MemOS #2839](https://github.com/MemTensor/MemOS/pull/2839) | Preserve source conversation text for serialized memory candidates in the reranker. |
 | [Notesnook Importer #371](https://github.com/streetwriters/notesnook-importer/pull/371) | Preserve scheduled Evernote reminders during ENEX import. |
 | [Unlayer React Email Editor #550](https://github.com/unlayer/react-email-editor/pull/550) | Compare complete resolved embed URLs to avoid redundant or incorrectly skipped script loading. |
-| [Ksoup #131](https://github.com/fleeksoft/ksoup/pull/131) · Open, follow-up requested | Correct relative URL resolution. |
 | [GleamHRM #144](https://github.com/glowlogix/gleamhrm/pull/144) | Align monthly absence counts with employee joining dates. |
 | [Cam Feed AI Classifier #1](https://github.com/datumbrain/cam-feed-ai-classifier/pull/1) | Reset pose confidence for people away from desks; verified with synthetic detections. |
 | [Sagawise #43](https://github.com/venturenox/sagawise/pull/43) | Validate publish payloads locally in the Python SDK. |
@@ -126,11 +127,26 @@ Proposed a fix for loading sets containing nested tuples. Added regression cover
 | [Deepgram Python Captions #28](https://github.com/deepgram/deepgram-python-captions/pull/28) | Preserve the original transcript during SRT and WebVTT export; all 50 local tests passed. |
 | [Shopify Toxiproxy #859](https://github.com/Shopify/toxiproxy/pull/859) | Preserve Go client error wrapping for callers; local client tests and vet passed. |
 | [AssemblyAI Python #442](https://github.com/AssemblyAI/assemblyai-python-sdk/pull/442) | Merge custom spelling rules before serialization to avoid redundant entries; 1,283 local unit tests passed. |
+| [Supabase JS #3191](https://github.com/supabase/supabase-js/pull/3191) | Preserve Realtime broadcast mount paths when removing the transport suffix; 530 package tests passed locally, one skipped. |
+| [Databend #21694](https://github.com/databendlabs/databend/pull/21694) | Handle missing and zero timings in benchmark reports; verified with synthetic reports, not a cloud benchmark. |
+| [Yek #291](https://github.com/prooflinedev/yek/pull/291) | Make configuration tests portable and add informational Windows CI; 62 targeted Windows tests and 404 Linux tests passed, with five existing Windows failures unchanged. |
+| [Firecrawl #6899](https://github.com/firecrawl/firecrawl/pull/6899) | Reject boolean wait-for values before integer coercion; 792 local Python SDK unit tests passed. |
+| [Notion SDK #884](https://github.com/makenotion/notion-sdk-js/pull/884) | Preserve earlier session events when a later SSE frame lacks a name; 182 selected SDK tests passed. |
+| [AutoRAG #2617](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2617) | Preserve source values in JSON, vCard and calendar parsers; all 314 focused parser tests passed. |
+| [cloud-init #7455](https://github.com/canonical/cloud-init/pull/7455) | Reject unrecognized network v2 device keys in the built-in validator; verified against synthetic configuration in an isolated Linux guest without Netplan. |
+| [Mattermost GitHub Plugin #1122](https://github.com/mattermost/mattermost-plugin-github/pull/1122) | Preselect the channel’s configured default repository in the Create Issue dialog; 49 local webapp tests passed. |
+| [Exa Python #324](https://github.com/exa-labs/exa-py/pull/324) | Honor Websets polling deadlines in sync and async helpers; 850 local tests passed, 32 skipped. |
+| [Karapace #1449](https://github.com/Aiven-Open/karapace/pull/1449) | Honor requested JSON indentation and spacing; all 30 focused tests passed. |
+| [Awesome SaaS #94](https://github.com/Alchemyst-ai/awesome-saas/pull/94) | Read all leaderboard search pages and preserve output on API errors; checked against synthetic responses. |
+| [LanceDB #7758](https://github.com/lancedb/lancedb/pull/7758) | Use bounded range reads for BlobReader lines; a local loopback replay reduced 257 requests to one, with 23 focused tests passing. |
+| [Ultralytics #28144](https://github.com/ultralytics/ultralytics/pull/28144) | Accept UTF-8 byte-order marks in CSV, TXT and stream source lists; the project team confirmed the cause and approach in [issue #28143](https://github.com/ultralytics/ultralytics/issues/28143#issuecomment-8296131642). Still open. |
+| [Braintrust Python SDK #1401](https://github.com/braintrustdata/braintrust-sdk-python/pull/1401) | Distinguish explicit null values from missing fields in eval row filters; 195 focused tests passed, 5 skipped. |
+| [dateparser #1734](https://github.com/scrapinghub/dateparser/pull/1734) · Closed (unmerged) | Proposed preserving source positions for appended time spans; closed without merge. |
 | [FastGPT #9247](https://github.com/labring/FastGPT/pull/9247) · Closed (unmerged) | Localize nested workflow errors without changing stored translation keys. |
 
 </details>
 
-These are upstream submissions, not all merged. Links show their current review and merge status.
+These are upstream submissions, not all merged. As of January 2, 2027: 9 merged, 72 open (including 2 drafts), and 4 closed without merge. Links show their current review and merge status.
 
 ## 03 / Additional research
 
